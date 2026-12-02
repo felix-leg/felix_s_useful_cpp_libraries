@@ -277,6 +277,7 @@ namespace vec {
 		
 		explicit(false) vec4(bool is_point = true) noexcept;
 		explicit(false) vec4(float _x, float _y, float _z, float _w) noexcept;
+		explicit(false) vec4(float _x, float _y, float _z, bool is_point = true) noexcept;
 		vec4(const vec4& other) = default;
 		vec4(vec4&& other) = default;
 		vec4(const vec3& v3, float _w) noexcept;

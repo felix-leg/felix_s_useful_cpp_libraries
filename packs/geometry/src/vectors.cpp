@@ -345,6 +345,7 @@ bvec4::bvec4(bool _x, bool _y, bool _z, bool _w) noexcept : x{_x}, y{_y}, z{_z},
 
 vec4::vec4(bool is_point) noexcept : x{0.0f}, y{0.0f}, z{0.0f}, w{is_point ? 1.0f : 0.0f} {}
 vec4::vec4(float _x, float _y, float _z, float _w) noexcept : x{_x}, y{_y}, z{_z}, w{_w} {}
+vec4::vec4(float _x, float _y, float _z, bool is_point) noexcept : x{_x}, y{_y}, z{_z}, w{is_point ? 1.0f : 0.0f} {}
 vec4::vec4(const vec3& v3, float _w) noexcept : x{v3.x}, y{v3.y}, z{v3.z}, w{_w} {}
 
 bool bvec4::all() const noexcept {
