@@ -65,7 +65,7 @@ namespace math {
 			case DEG:
 				return value / 360.0f;
 			case RAD:
-				return (value / std::numbers::pi_v<float> * 2.0f);
+				return (value / std::numbers::pi_v<float> / 2.0f);
 			case TURN:
 				return value;
 		}
